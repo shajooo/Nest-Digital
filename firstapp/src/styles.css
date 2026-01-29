@@ -1,0 +1,20 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Make app a column so the footer can stick to the bottom on short pages */
+html, body, app-root {
+  height: 100%;
+}
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.app-shell main {
+  flex: 1 0 auto; /* allow main content to grow and push footer down */
+}
+footer {
+  margin-top: auto; /* ensure footer stays at the bottom */
+}
+
+/* Small helper spacing */
+.section-compact {margin-top:1rem; margin-bottom:1rem;}
